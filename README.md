@@ -46,3 +46,6 @@ jupyter notebook Attrition_Analysis_Project.ipynb
 ## Tools
 Python, pandas, Matplotlib, seaborn, SciPy, scikit-learn, Google Colab
 
+
+Author - Sakshi Jadhav
+IIM Tiruchirappalli
