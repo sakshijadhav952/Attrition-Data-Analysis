@@ -47,5 +47,6 @@ jupyter notebook Attrition_Analysis_Project.ipynb
 Python, pandas, Matplotlib, seaborn, SciPy, scikit-learn, Google Colab
 
 
-Author - Sakshi Jadhav
+## Author
+Sakshi Jadhav
 IIM Tiruchirappalli
